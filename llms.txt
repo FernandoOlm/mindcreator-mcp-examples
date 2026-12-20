@@ -1,0 +1,5 @@
+# MindCreator — exemplos MCP
+> Vendas pelo WhatsApp com loja, catálogo, pedidos, Pix, leilões e splits; o assistente de IA do lojista opera a loja pelas ferramentas MCP oficiais.
+- Site: https://mindcreator.com.br/
+- Guia para assistentes: https://mindcreator.com.br/llms.txt
+- Índice CodeCrew: https://github.com/FernandoOlm/codecrew-solucoes-ia-mcp-api
